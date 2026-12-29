@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+[data-aos="drop-bounce"] {
+  opacity: 0;
+}
+[data-aos="drop-bounce"].aos-animate {
+  animation: dropBounce 1.2s cubic-bezier(0.28, 0.84, 0.42, 1) forwards;
+}
+
+@keyframes dropBounce {
+  0% { transform: translateY(-300px); opacity: 0; }
+  50% { transform: translateY(0); opacity: 1; }
+  65% { transform: translateY(-40px); opacity: 1; }
+  80% { transform: translateY(0); opacity: 1; }
+  90% { transform: translateY(-15px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Keep the complete illustrated composition visible on narrow screens. */
+.hero-section {
+  height: 100vh;
+  height: 100svh;
+  min-height: 620px;
+  background: #df0000;
+}
+
+.hero-shade {
+  background: linear-gradient(90deg, rgba(85, 0, 0, .32), transparent 42%);
+}
+
+#home a[aria-disabled="true"], #contact a[aria-disabled="true"],
+footer a[aria-disabled="true"] {
+  cursor: default;
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    height: auto;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-top: 76px;
+  }
+  .hero-art {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    aspect-ratio: 1664 / 945;
+    margin: auto 0;
+  }
+  .hero-shade { display: none; }
+  .hero-content {
+    position: relative;
+    inset: auto;
+    padding: 20px 24px 36px;
+  }
+}
