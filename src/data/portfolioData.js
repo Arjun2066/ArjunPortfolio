@@ -157,8 +157,20 @@ export const projects = [
     isFlagship: true,
   },
   {
-    id: "gachaport",
+    id: "render-clone",
     number: "02",
+    badge: "Live",
+    title: "Render Website Clone",
+    description: "A clone of the Render website, hosted on GitHub Pages.",
+    techTags: ["Website Clone", "Web"],
+    links: {
+      demo: "https://arjun2066.github.io/clone_x/",
+    },
+    isFlagship: false,
+  },
+  {
+    id: "gachaport",
+    number: "03",
     badge: "Live",
     title: "Gachaport",
     description:
@@ -171,7 +183,7 @@ export const projects = [
   },
   {
     id: "senpai",
-    number: "03",
+    number: "04",
     badge: "Under Development",
     title: "senpAI",
     description:
@@ -184,7 +196,7 @@ export const projects = [
   },
   {
     id: "openai-dots-clone",
-    number: "04",
+    number: "05",
     badge: "Under Development",
     title: "OpenAI Dots Clone",
     description:
