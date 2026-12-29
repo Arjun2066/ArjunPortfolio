@@ -3,7 +3,7 @@ import stackImage from '../assets/about/VC.png';
 import reactIcon from '../assets/about/react.png';
 import nodeIcon from '../assets/about/node.png';
 import mongoIcon from '../assets/about/mongodb.png';
-import honoIcon from '../assets/technologies/hono.svg';
+import cppIcon from '../assets/technologies/cplusplus.svg';
 import rustIcon from '../assets/technologies/rust.svg';
 import pythonIcon from '../assets/technologies/python-logo.png';
 import { aboutContent } from '../data/portfolioData';
@@ -12,7 +12,7 @@ const technologies = [
   { src: reactIcon, label: 'React' },
   { src: nodeIcon, label: 'Node.js' },
   { src: mongoIcon, label: 'MongoDB', wide: true },
-  { src: honoIcon, label: 'Hono' },
+  { src: cppIcon, label: 'C++' },
   { src: rustIcon, label: 'Rust' },
   { src: pythonIcon, label: 'Python' },
 ];

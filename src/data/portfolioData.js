@@ -23,6 +23,7 @@ export const personalInfo = {
 };
 
 export const socialLinks = {
+  buyMeACoffee: "https://buymeacoffee.com/vineetaarjv",
   github: import.meta.env.VITE_GITHUB_URL || "https://github.com/Arjun2066",
   leetcode: "https://leetcode.com/u/Arjunverma07/",
   linkedin: import.meta.env.VITE_LINKEDIN_URL || "https://www.linkedin.com/in/arjun-verma-1a0120387/",
@@ -209,7 +210,7 @@ export const contributions = [
     ],
     "prNumber": 1196,
     "prUrl": "https://github.com/microsoft/FreeHand/pull/1196",
-    "status": "Open"
+    "status": "Merged"
   },
   {
     "name": "Microsoft TwinX",

@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import coffeeIcon from '../assets/technologies/buy-me-a-coffee.svg';
 import { emailjsConfig, personalInfo, socialLinks } from '../data/portfolioData';
 
 const Contact = () => {
@@ -118,6 +119,11 @@ const Contact = () => {
               </a>
               <a href={socialLinks.leetcode} target="_blank" rel="noopener noreferrer" className="text-xs font-black uppercase tracking-wider bg-white/10 hover:bg-white hover:text-red-600 border border-white/20 px-4 py-2 rounded-full transition-all duration-300">
                 LeetCode
+              </a>
+              <a href={socialLinks.buyMeACoffee} target="_blank" rel="noopener noreferrer"
+                className="flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-xs font-black uppercase tracking-wider transition-all duration-300 hover:bg-white hover:text-red-600">
+                <img src={coffeeIcon} alt="" className="h-4 w-4 object-contain" />
+                Buy Me a Coffee
               </a>
             </div>
           </div>
