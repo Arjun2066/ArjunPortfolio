@@ -147,9 +147,9 @@ export const projects = [
     id: "notes-app",
     number: "01",
     badge: "Live",
-    title: "NotesApp",
+    title: "JustNote",
     description:
-      "A notes application that is deployed and available to use.",
+      "A web-based note-taking application that makes it easy to create, organize, edit, and manage personal notes through a clean and intuitive interface.",
     techTags: ["Notes", "Web App"],
     links: {
       demo: "https://justnote-azure.vercel.app/",
@@ -160,9 +160,9 @@ export const projects = [
     id: "render-clone",
     number: "02",
     badge: "Live",
-    title: "Render Website Clone",
-    description: "A clone of the Render website, hosted on GitHub Pages.",
-    techTags: ["Website Clone", "Web"],
+    title: "Cloner",
+    description: "A frontend recreation of Render's website, built to closely reproduce its visual identity, page layouts, and responsive user experience while exploring modern frontend development techniques.",
+    techTags: ["Frontend", "Website Clone"],
     links: {
       demo: "https://arjun2066.github.io/clone_x/",
     },
@@ -174,21 +174,21 @@ export const projects = [
     badge: "Live",
     title: "Gachaport",
     description:
-      "A web project that is deployed and available to use.",
-    techTags: ["Web App"],
+      "An interactive, anime-inspired portfolio experience combining Live2D character integration, a gacha-inspired interface, and an AI-powered assistant to create a more engaging way to explore projects and content.",
+    techTags: ["React", "TypeScript", "AI Integration"],
     links: {
       demo: "https://gachaport-tan.vercel.app/",
     },
     isFlagship: false,
   },
   {
-    id: "senpai",
+    id: "intervue",
     number: "04",
     badge: "Under Development",
-    title: "senpAI",
+    title: "Intervue",
     description:
-      "Local-first AI code review tool. Currently under development.",
-    techTags: ["AI", "Code Review", "Local-first"],
+      "An AI-powered interview preparation platform built around multiple collaborating AI agents. The platform is designed to simulate realistic technical interviews, evaluate candidate responses, provide personalized feedback, and help developers identify areas for improvement through an interactive interview experience.",
+    techTags: ["AI Agents", "Interview Simulation", "Full-Stack Development"],
     links: {
       demo: null,
     },
@@ -198,10 +198,10 @@ export const projects = [
     id: "openai-dots-clone",
     number: "05",
     badge: "Under Development",
-    title: "OpenAI Dots Clone",
+    title: "Tachebot",
     description:
-      "AI agent workspace project. Currently under development.",
-    techTags: ["AI Agents", "Workspace"],
+      "An AI agent collaboration workspace designed to connect independent agents, enabling them to communicate, exchange context, coordinate tasks, and collaborate through a unified, human-observable interface.",
+    techTags: ["AI Agents", "Agent Collaboration", "Automation"],
     links: {
       demo: null,
     },
@@ -248,7 +248,7 @@ export const contributions = [
     ],
     "prNumber": 604,
     "prUrl": "https://github.com/microsoft/TypeChat/pull/604",
-    "status": "Open"
+    "status": "Merged"
   },
   {
     "name": "neo.mjs",
