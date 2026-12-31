@@ -1,21 +1,44 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { personalInfo } from '../data/portfolioData';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const progressBarRef = useRef(null);
 
-  // Handle scroll to make navbar more solid
+  // Handle scroll to make navbar solid and update scroll progress bar
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 50) {
-        setIsScrolled(true);
-      } else {
-        setIsScrolled(false);
+    let rafId = null;
+
+    const updateOnScroll = () => {
+      rafId = null;
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      setIsScrolled(scrollTop > 50);
+
+      if (progressBarRef.current) {
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? Math.min(Math.max(scrollTop / docHeight, 0), 1) : 0;
+        progressBarRef.current.style.transform = `scaleX(${progress})`;
       }
     };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+
+    const handleScrollOrResize = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(updateOnScroll);
+      }
+    };
+
+    updateOnScroll();
+    window.addEventListener('scroll', handleScrollOrResize, { passive: true });
+    window.addEventListener('resize', handleScrollOrResize, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', handleScrollOrResize);
+      window.removeEventListener('resize', handleScrollOrResize);
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+      }
+    };
   }, []);
 
   const navLinks = [
@@ -117,6 +140,19 @@ const Navbar = () => {
              </a>
           </div>
         </div>
+      </div>
+      {/* Scroll Progress Bar */}
+      <div
+        aria-hidden="true"
+        className={`pointer-events-none absolute bottom-0 left-0 h-[2px] w-full transition-colors duration-300 ${
+          isScrolled && !isOpen ? 'bg-white/10' : 'bg-transparent'
+        }`}
+      >
+        <div
+          ref={progressBarRef}
+          className="h-full w-full origin-left bg-[#ff2a2a] will-change-transform"
+          style={{ transform: 'scaleX(0)' }}
+        />
       </div>
     </nav>
   );
