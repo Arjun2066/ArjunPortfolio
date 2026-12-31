@@ -21,6 +21,40 @@ body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
+::selection {
+  background-color: #ff2a2a;
+  color: #000000;
+}
+
+::-moz-selection {
+  background-color: #ff2a2a;
+  color: #000000;
+}
+
+#home::selection,
+#home *::selection,
+#about::selection,
+#about *::selection,
+#certifications::selection,
+#certifications *::selection,
+#contact .bg-\[\#ff2a2a\]::selection,
+#contact .bg-\[\#ff2a2a\] *::selection {
+  background-color: #ffffff;
+  color: #ff2a2a;
+}
+
+#home::-moz-selection,
+#home *::-moz-selection,
+#about::-moz-selection,
+#about *::-moz-selection,
+#certifications::-moz-selection,
+#certifications *::-moz-selection,
+#contact .bg-\[\#ff2a2a\]::-moz-selection,
+#contact .bg-\[\#ff2a2a\] *::-moz-selection {
+  background-color: #ffffff;
+  color: #ff2a2a;
+}
+
 [data-aos="drop-bounce"] {
   opacity: 0;
 }
