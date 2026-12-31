@@ -369,9 +369,17 @@ export const contributions = [
 
 export const certificates = {
   featured: [
+    {
+      name: "Introduction to JavaScript Security",
+      issuer: "The Linux Foundation",
+      courseId: "LFS184",
+      skills: ["JavaScript", "Web Security", "Application Security", "Secure Coding"],
+      status: "Completed",
+      credentialUrl: "https://www.credly.com/badges/1f0bd9b7-d65f-46c5-a6d1-55bb6a6fa9a3/",
+    },
     { name: "Claude Code in Action", issuer: "Anthropic", skills: ["Claude Code"], status: "Completed", credentialUrl: "https://academy.claude.com/verify/95cc00b6850af168d782bc259b169781" },
     { name: "HackerRank JavaScript Certificate", issuer: "HackerRank", skills: ["JavaScript"], status: "Completed", credentialUrl: "https://www.hackerrank.com/certificates/6413eb379343" },
-    { name: "AWS Cloud", issuer: "AWS", skills: ["Cloud computing"], status: "In Progress", credentialUrl: null },
+    { name: "AWS Cloud Practitioner", issuer: "AWS", skills: ["Cloud computing"], status: "In Progress", credentialUrl: null },
     { name: "GitHub Foundations", issuer: "GitHub", skills: ["GitHub", "Version control"], status: "In Progress", credentialUrl: null },
     { name: "MongoDB Node.js Developer", issuer: "MongoDB", skills: ["MongoDB", "Node.js"], status: "In Progress", credentialUrl: null },
   ],

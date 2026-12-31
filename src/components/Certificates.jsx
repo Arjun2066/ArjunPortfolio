@@ -8,13 +8,16 @@ const CertificateCard = ({ cert, index }) => (
       {cert.status}
     </span>
     <h3 className="mb-1 text-xl font-black leading-tight text-white">{cert.name}</h3>
-    <p className="mb-5 text-xs font-bold uppercase tracking-wider text-white/75">{cert.issuer}</p>
+    <p className="mb-5 text-xs font-bold uppercase tracking-wider text-white/75">
+      {cert.issuer}
+      {cert.courseId ? ` · ${cert.courseId}` : ''}
+    </p>
     <div className="mb-5 flex flex-wrap gap-2">
       {cert.skills.map(skill => <span key={skill} className="rounded-full border border-white/25 px-3 py-1 text-xs font-semibold text-white">{skill}</span>)}
     </div>
     <div className="mt-auto border-t border-white/20 pt-4">
       {cert.credentialUrl ? (
-        <a href={cert.credentialUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-bold text-white underline underline-offset-4">View credential ↗</a>
+        <a href={cert.credentialUrl} target="_blank" rel="noopener noreferrer" className="text-sm font-bold text-white underline underline-offset-4">View Credential ↗</a>
       ) : <span className="text-xs font-semibold text-white/70">{cert.status === 'Completed' ? 'Credential link pending' : 'Learning in progress'}</span>}
     </div>
   </article>
